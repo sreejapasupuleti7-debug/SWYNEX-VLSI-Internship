@@ -1,6 +1,7 @@
 
-validation_id,scenario,input_a,input_b,expected_behavior,observed_result,evidence,status
-V01,Normal input,1,1,Valid binary input,Not tested,Pending test,Not run
-V02,Missing input,1,,Flag missing input,Not tested,Pending test,Not run
-V03,Invalid input,2,1,Reject non-binary input,Not tested,Pending test,Not run
+validation_id,scenario,reset,enable,input_a,input_b,expected_output,observed_result,evidence,status
+V01,Normal operation,0,1,1,1,1,Not tested,Pending test,Not run
+V02,Reset active,1,1,1,1,0,Not tested,Pending test,Not run
+V03,Enable disabled,0,0,1,1,0,Not tested,Pending test,Not run
+
 
