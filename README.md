@@ -1,43 +1,48 @@
-SWYNEX-VLSI-Internship
+Logic Controller – SWYNEX VLSI Internship
 
-VLSI Design Internship – Task 01: Specify Logic
+1. Project Overview
 
-1. Objective
+This project implements a simple logic controller using Verilog HDL as part of the SWYNEX VLSI Design Internship.
 
-To define and verify the logic of a digital circuit using specified input conditions and a truth table.
+2. Objective
 
-2. Inputs
+To design and verify a logic controller using reset, enable, input A, and input B signals.
 
-- Reset
-- Enable
-- Input A
-- Input B
+3. Inputs and Output
 
-3. Output
+- "reset": Active-high reset signal.
+- "enable": Enables the logic operation.
+- "input_a": First data input.
+- "input_b": Second data input.
+- "y": Output signal.
 
-- Expected Output
+4. Boolean Expression
 
-4. Logic Description
+"y = (~reset) & enable & input_a & input_b"
 
-The output is HIGH (1) only when:
+The output is HIGH only when reset is LOW, enable is HIGH, and both inputs are HIGH.
 
-- Reset = 0
-- Enable = 1
-- Input A = 1
-- Input B = 1
+5. Project Files
 
-For all other input combinations, the output is LOW (0).
+- "logic_controller.v" – Verilog design.
+- "logic_controller_tb.v" – Verilog testbench.
+- "truth-table.csv" – Complete truth table.
+- "validation-report.csv" – Simulation validation results.
+- "assumptions.md" – Design assumptions.
 
-5. Boolean Expression
+6. Verification
 
-Y = RESET' · ENABLE · A · B
+The design was simulated using EDA Playground with Icarus Verilog.
 
-6. Project Files
+Four test cases were verified successfully:
 
-- "truth-table.csv" – Contains all 16 input combinations.
-- "assumptions.md" – Documents the logic assumptions.
-- "validation-report.csv" – Contains validation results.
+- Normal operation
+- Reset active
+- Enable disabled
+- Input B LOW
+
+All four observed outputs matched their expected outputs.
 
 7. Conclusion
 
-The specified logic was represented using a Boolean expression and a truth table covering all 16 possible input combinations.
+The logic controller was successfully designed and simulated using Verilog HDL. The simulation results matched the expected behavior for all four tested cases.
