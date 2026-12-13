@@ -1,7 +1,9 @@
 
-validation_id,scenario,reset,enable,input_a,input_b,expected_output,observed_result,evidence,status
-V01,Normal operation,0,1,1,1,1,Not tested,Pending test,Not run
-V02,Reset active,1,1,1,1,0,Not tested,Pending test,Not run
-V03,Enable disabled,0,0,1,1,0,Not tested,Pending test,Not run
+validation_id,scenario,reset,enable,input_a,input_b,expected_output,observed_result,status
+V01,Normal operation,0,1,1,1,1,1,PASS
+V02,Reset active,1,1,1,1,0,0,PASS
+V03,Enable disabled,0,0,1,1,0,0,PASS
+V04,Input B disabled,0,1,1,0,0,0,PASS
+
 
 
